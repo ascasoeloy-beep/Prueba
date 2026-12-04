@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Testweb"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+format:
+  html:
+    theme:
+      - cerulean
+      - brand
+    fontsize: 1.2em
+    css: styles.css
+    toc: true
+
+
+
